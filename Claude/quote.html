@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get free solar quote from Exceed Engineering. Customized solar system quotation for residential, commercial & industrial. Response within 24 hours.">
+    <meta name="keywords" content="solar quote, solar quotation, solar system price, get solar quote, free solar estimate">
+
+    <title>Get Free Solar Quote - Customized Solar Solutions | Exceed Engineering</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1 class="logo-text">EXCEED <span class="logo-highlight">SOLAR</span></h1>
+                    </a>
+                </div>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li class="dropdown">
+                            <a href="services.html" class="nav-link">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="residential.html">Residential Solar</a></li>
+                                <li><a href="commercial.html">Commercial & Industrial</a></li>
+                                <li><a href="solar-parks.html">Solar Energy Parks</a></li>
+                                <li><a href="services.html#epc">EPC Services</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="products.html" class="nav-link">Products</a></li>
+                        <li><a href="projects.html" class="nav-link">Projects</a></li>
+                        <li class="dropdown">
+                            <a href="resources.html" class="nav-link">Resources</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="resources.html#calculator">Solar Calculator</a></li>
+                                <li><a href="resources.html#subsidy">Subsidy Info</a></li>
+                                <li><a href="resources.html#faq">FAQs</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-cta">
+                    <a href="tel:+919881079027" class="phone-link">
+                        <span class="phone-icon">📞</span> 9881079027
+                    </a>
+                    <a href="quote.html" class="btn btn-primary">Get Quote</a>
+                </div>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Get Free Solar Quote</h1>
+            <p class="page-subtitle">Customized Solar Solutions Tailored to Your Needs</p>
+        </div>
+    </section>
+
+    <!-- Quote Benefits -->
+    <section class="quote-benefits">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Free Consultation</h3>
+                    <p>No obligation, expert advice</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>24-Hour Response</h3>
+                    <p>Quick turnaround time</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Detailed cost breakdown</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Customized Solution</h3>
+                    <p>Tailored to your requirements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-form-section">
+        <div class="container">
+            <div class="quote-wrapper">
+                <div class="quote-intro">
+                    <h2>Request Your Custom Solar Quote</h2>
+                    <p>Fill out the form below with your details and requirements. Our solar experts will analyze your needs and provide a comprehensive quotation within 24 hours.</p>
+
+                    <div class="quote-features">
+                        <h3>What You'll Receive:</h3>
+                        <ul>
+                            <li>Detailed system sizing based on your energy consumption</li>
+                            <li>Complete cost breakdown including components and installation</li>
+                            <li>Expected energy generation and savings analysis</li>
+                            <li>Return on investment (ROI) calculation</li>
+                            <li>Government subsidy information (if applicable)</li>
+                            <li>Financing options and payment plans</li>
+                            <li>Technical specifications of recommended components</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="quote-form-wrapper">
+                    <form class="quote-form" id="quoteForm">
+                        <h3>Personal Information</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="altPhone">Alternate Phone (Optional)</label>
+                                <input type="tel" id="altPhone" name="altPhone" placeholder="Alternate number" pattern="[0-9]{10}">
+                            </div>
+                        </div>
+
+                        <h3>Property Information</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="propertyType">Property Type *</label>
+                                <select id="propertyType" name="propertyType" required>
+                                    <option value="">Select Property Type</option>
+                                    <option value="independent-house">Independent House</option>
+                                    <option value="apartment">Apartment/Flat</option>
+                                    <option value="villa">Villa/Bungalow</option>
+                                    <option value="office">Office Building</option>
+                                    <option value="factory">Factory/Manufacturing Unit</option>
+                                    <option value="warehouse">Warehouse</option>
+                                    <option value="hotel">Hotel/Restaurant</option>
+                                    <option value="hospital">Hospital/Healthcare</option>
+                                    <option value="educational">Educational Institute</option>
+                                    <option value="retail">Retail/Showroom</option>
+                                    <option value="farmland">Farm/Agricultural Land</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="roofType">Roof Type *</label>
+                                <select id="roofType" name="roofType" required>
+                                    <option value="">Select Roof Type</option>
+                                    <option value="rcc">RCC/Concrete Roof</option>
+                                    <option value="metal">Metal/Tin Roof</option>
+                                    <option value="asbestos">Asbestos Sheet</option>
+                                    <option value="tile">Tile Roof</option>
+                                    <option value="ground">Ground Mounted</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="address">Complete Address *</label>
+                                <textarea id="address" name="address" rows="2" required placeholder="House/Building number, Street, Area"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required placeholder="City">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pincode">Pincode *</label>
+                                <input type="text" id="pincode" name="pincode" required placeholder="6-digit pincode" pattern="[0-9]{6}">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="roofArea">Available Roof/Land Area (sq.ft.) *</label>
+                                <input type="number" id="roofArea" name="roofArea" required placeholder="e.g., 500" min="0">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="roofOrientation">Roof Orientation</label>
+                                <select id="roofOrientation" name="roofOrientation">
+                                    <option value="">Select Orientation</option>
+                                    <option value="south">South Facing</option>
+                                    <option value="east">East Facing</option>
+                                    <option value="west">West Facing</option>
+                                    <option value="north">North Facing</option>
+                                    <option value="mixed">Mixed</option>
+                                    <option value="not-sure">Not Sure</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <h3>Energy Consumption Details</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="monthlyBill">Average Monthly Electricity Bill (₹) *</label>
+                                <input type="number" id="monthlyBill" name="monthlyBill" required placeholder="e.g., 5000" min="0">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="monthlyUnits">Average Monthly Units Consumed</label>
+                                <input type="number" id="monthlyUnits" name="monthlyUnits" placeholder="e.g., 500 units" min="0">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tariffRate">Electricity Tariff Rate (₹/unit)</label>
+                                <input type="number" id="tariffRate" name="tariffRate" placeholder="e.g., 8" min="0" step="0.1">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="connection">Connection Type</label>
+                                <select id="connection" name="connection">
+                                    <option value="">Select Connection Type</option>
+                                    <option value="single-phase">Single Phase</option>
+                                    <option value="three-phase">Three Phase</option>
+                                    <option value="not-sure">Not Sure</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <h3>System Preferences</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="systemType">Preferred System Type *</label>
+                                <select id="systemType" name="systemType" required>
+                                    <option value="">Select System Type</option>
+                                    <option value="on-grid">On-Grid (Grid-Tied) - Most Common</option>
+                                    <option value="hybrid">Hybrid (Grid + Battery Backup)</option>
+                                    <option value="off-grid">Off-Grid (Complete Independence)</option>
+                                    <option value="not-sure">Not Sure - Need Recommendation</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredCapacity">Preferred System Capacity (if known)</label>
+                                <select id="preferredCapacity" name="preferredCapacity">
+                                    <option value="">Select Capacity</option>
+                                    <option value="1kw">1 kW</option>
+                                    <option value="2kw">2 kW</option>
+                                    <option value="3kw">3 kW</option>
+                                    <option value="4kw">4 kW</option>
+                                    <option value="5kw">5 kW</option>
+                                    <option value="10kw">10 kW</option>
+                                    <option value="25kw">25 kW</option>
+                                    <option value="50kw">50 kW</option>
+                                    <option value="100kw">100 kW</option>
+                                    <option value="100kw-plus">Above 100 kW</option>
+                                    <option value="not-sure">Not Sure</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timeline">Expected Timeline *</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">When do you want to install?</option>
+                                <option value="immediate">Immediate (Within 1 month)</option>
+                                <option value="1-3months">1-3 months</option>
+                                <option value="3-6months">3-6 months</option>
+                                <option value="6months-plus">More than 6 months</option>
+                                <option value="just-exploring">Just Exploring Options</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Budget Range (Optional)</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select Budget Range</option>
+                                <option value="under-1lakh">Under ₹1 Lakh</option>
+                                <option value="1-2lakh">₹1-2 Lakhs</option>
+                                <option value="2-5lakh">₹2-5 Lakhs</option>
+                                <option value="5-10lakh">₹5-10 Lakhs</option>
+                                <option value="10-25lakh">₹10-25 Lakhs</option>
+                                <option value="25lakh-plus">Above ₹25 Lakhs</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+
+                        <h3>Additional Information</h3>
+
+                        <div class="form-group">
+                            <label for="hearAbout">How did you hear about us?</label>
+                            <select id="hearAbout" name="hearAbout">
+                                <option value="">Select Option</option>
+                                <option value="google">Google Search</option>
+                                <option value="social-media">Social Media</option>
+                                <option value="friend-referral">Friend/Family Referral</option>
+                                <option value="existing-customer">Existing Customer</option>
+                                <option value="advertisement">Advertisement</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="requirements">Additional Requirements or Questions</label>
+                            <textarea id="requirements" name="requirements" rows="4" placeholder="Please share any specific requirements, concerns, or questions you have about solar installation..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" name="siteVisit" id="siteVisit">
+                                I would like a free site visit/survey before quotation
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" name="subsidyHelp" id="subsidyHelp">
+                                I need assistance with government subsidy application
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" name="financing" id="financing">
+                                I'm interested in financing/loan options
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" name="consent" id="consent" required>
+                                I agree to receive quotation and follow-up communication from Exceed Engineering *
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Submit Quote Request</button>
+
+                        <p class="form-message" id="formMessage"></p>
+
+                        <p class="form-note">
+                            <strong>Note:</strong> All information provided will be kept confidential and used only for preparing your solar quotation. We respect your privacy and will not share your details with third parties.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Happens Next -->
+    <section class="next-steps">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Happens Next?</h2>
+                <p class="section-subtitle">Our simple 4-step process</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Form Submission</h3>
+                    <p>You submit the quote request form with your details and requirements.</p>
+                    <span class="step-time">Immediate</span>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Expert Analysis</h3>
+                    <p>Our solar experts analyze your requirements and prepare a customized solution.</p>
+                    <span class="step-time">Within 24 hours</span>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Detailed Quotation</h3>
+                    <p>Receive comprehensive quotation via email and phone call from our team.</p>
+                    <span class="step-time">24-48 hours</span>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Site Visit & Finalization</h3>
+                    <p>Free site visit for final assessment and quotation refinement (if needed).</p>
+                    <span class="step-time">As per your convenience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact -->
+    <section class="quick-contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prefer to Talk to Us Directly?</h2>
+                <p>Our solar experts are available to discuss your requirements</p>
+                <div class="cta-buttons">
+                    <a href="tel:+919881079027" class="btn btn-primary btn-large">Call: 9881079027</a>
+                    <a href="https://wa.me/919881079027" target="_blank" class="btn btn-outline btn-large">WhatsApp Us</a>
+                    <a href="contact.html" class="btn btn-secondary btn-large">Contact Page</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">EXCEED <span class="logo-highlight">SOLAR</span></h3>
+                    <p class="footer-description">Leading solar EPC company providing end-to-end solar solutions for residential, commercial, and industrial applications across India.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                        <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                        <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="residential.html">Residential Solar</a></li>
+                        <li><a href="commercial.html">Commercial Solar</a></li>
+                        <li><a href="commercial.html">Industrial Solar</a></li>
+                        <li><a href="solar-parks.html">Solar Energy Parks</a></li>
+                        <li><a href="services.html#epc">EPC Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            PL 09-99, Shop-C/1, Sawant Plaza & Block,<br>
+                            Mide, Pimpri Chinchwad,<br>
+                            Pune - 411019, Maharashtra
+                        </li>
+                        <li>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:+919881079027">Rohan: +91 9881079027</a><br>
+                            <a href="tel:+917058401563">Sagar: +91 7058401563</a>
+                        </li>
+                        <li>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:info@exceedsolar.co.in">info@exceedsolar.co.in</a>
+                        </li>
+                        <li>
+                            <strong>Hours:</strong><br>
+                            Mon-Sat: 9:00 AM - 7:00 PM<br>
+                            Sunday: Closed
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Exceed Engineering Pvt. Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919881079027" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <span class="whatsapp-icon">💬</span>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+    <script>
+    // Quote Form Handling
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const formMessage = document.getElementById('formMessage');
+        const formData = new FormData(this);
+
+        // Validation
+        const consent = document.getElementById('consent').checked;
+        if (!consent) {
+            alert('Please agree to receive quotation and communication');
+            return;
+        }
+
+        // Show loading message
+        formMessage.textContent = 'Submitting your quote request...';
+        formMessage.style.color = '#007bff';
+
+        // Simulate form submission (replace with actual backend integration)
+        setTimeout(() => {
+            formMessage.textContent = 'Thank you! Your quote request has been submitted successfully. Our team will contact you within 24 hours with a detailed quotation.';
+            formMessage.style.color = '#28a745';
+
+            // Scroll to message
+            formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            // Reset form
+            this.reset();
+
+            // Clear message after 10 seconds
+            setTimeout(() => {
+                formMessage.textContent = '';
+            }, 10000);
+        }, 1500);
+
+        // In production, send data to backend:
+        // fetch('/api/quote', {
+        //     method: 'POST',
+        //     body: formData
+        // })
+        // .then(response => response.json())
+        // .then(data => {
+        //     // Handle success
+        // })
+        // .catch(error => {
+        //     // Handle error
+        // });
+    });
+
+    // Form field interactions
+    document.getElementById('propertyType').addEventListener('change', function() {
+        const value = this.value;
+        const roofTypeField = document.getElementById('roofType');
+
+        if (value === 'farmland') {
+            roofTypeField.value = 'ground';
+        }
+    });
+
+    document.getElementById('monthlyBill').addEventListener('input', function() {
+        const bill = parseFloat(this.value);
+        const tariffField = document.getElementById('tariffRate');
+
+        if (!tariffField.value && bill) {
+            tariffField.value = '8'; // Default tariff suggestion
+        }
+    });
+    </script>
+</body>
+</html>

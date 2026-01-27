@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Free Solar Quote | Exceed Engineering</title>
+  <meta name="description" content="Request a free solar quote in 24 hours. Share your property and energy details with Exceed Engineering Pvt. Ltd." />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span>Exceed</span>Engineering</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <div class="nav-item">
+          <a href="services.html">Services ▾</a>
+          <div class="dropdown">
+            <a href="residential.html">Residential Solar</a>
+            <a href="commercial.html">Commercial &amp; Industrial</a>
+            <a href="solar-parks.html">Solar Energy Parks</a>
+            <a href="services.html#epc">EPC Services</a>
+          </div>
+        </div>
+        <a href="products.html">Products</a>
+        <a href="projects.html">Projects</a>
+        <div class="nav-item">
+          <a href="resources.html">Resources ▾</a>
+          <div class="dropdown">
+            <a href="resources.html#calculator">Solar Calculator</a>
+            <a href="resources.html#subsidy">Subsidy Info</a>
+            <a href="resources.html#faqs">FAQs</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-outline" href="quote.html">Get Quote</a>
+        <a class="btn btn-dark" href="tel:+919881079027">Call 9881079027</a>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-label="Mobile menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="projects.html">Projects</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact</a>
+    <a href="quote.html">Get Quote</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">Get Quote</span>
+        <h1>Get Your Free Solar Quote in 24 Hours</h1>
+        <p>Our experts will analyze your requirements and send a customized proposal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-column">
+        <div class="form-card">
+          <h2>Quote Request Form</h2>
+          <form class="form-grid" data-validate>
+            <h3>Personal Information</h3>
+            <input type="text" name="full-name" placeholder="Full Name*" required />
+            <input type="tel" name="mobile" placeholder="Mobile Number*" required />
+            <input type="email" name="email" placeholder="Email Address*" required />
+            <input type="text" name="city" placeholder="City/Location*" required />
+
+            <h3>Property Details</h3>
+            <div class="form-grid two-col">
+              <label><input type="radio" name="property-type" required /> Residential Individual Home</label>
+              <label><input type="radio" name="property-type" /> Residential Building</label>
+              <label><input type="radio" name="property-type" /> Commercial</label>
+              <label><input type="radio" name="property-type" /> Industrial</label>
+              <label><input type="radio" name="property-type" /> Land for Solar Park</label>
+            </div>
+            <div class="form-grid two-col">
+              <label><input type="radio" name="roof-type" /> RCC</label>
+              <label><input type="radio" name="roof-type" /> Tin Shed</label>
+              <label><input type="radio" name="roof-type" /> Asbestos</label>
+              <label><input type="radio" name="roof-type" /> Ground Mounted</label>
+            </div>
+            <input type="text" name="roof-area" placeholder="Approximate Roof Area (sq ft)" />
+            <div class="form-grid two-col">
+              <label><input type="radio" name="ownership" /> Owned</label>
+              <label><input type="radio" name="ownership" /> Rented</label>
+              <label><input type="radio" name="ownership" /> Lease</label>
+            </div>
+
+            <h3>Energy Requirements</h3>
+            <input type="number" name="bill" placeholder="Average Monthly Electricity Bill (₹)*" required />
+            <select name="system-size">
+              <option value="">Desired System Size</option>
+              <option>Not Sure</option>
+              <option>1 kW</option>
+              <option>2 kW</option>
+              <option>3 kW</option>
+              <option>5 kW</option>
+              <option>10 kW</option>
+              <option>20 kW</option>
+              <option>50 kW+</option>
+              <option>Custom</option>
+            </select>
+            <div class="form-grid two-col">
+              <label><input type="checkbox" name="purpose" /> Reduce Bills</label>
+              <label><input type="checkbox" name="purpose" /> Backup Power</label>
+              <label><input type="checkbox" name="purpose" /> Complete Off-Grid</label>
+              <label><input type="checkbox" name="purpose" /> Commercial Use</label>
+              <label><input type="checkbox" name="purpose" /> Investment</label>
+            </div>
+
+            <h3>Project Timeline</h3>
+            <div class="form-grid two-col">
+              <label><input type="radio" name="timeline" required /> Immediately</label>
+              <label><input type="radio" name="timeline" /> Within 1 month</label>
+              <label><input type="radio" name="timeline" /> 1-3 months</label>
+              <label><input type="radio" name="timeline" /> 3-6 months</label>
+              <label><input type="radio" name="timeline" /> Just Exploring</label>
+            </div>
+
+            <h3>Additional Information</h3>
+            <textarea name="requirements" placeholder="Any Specific Requirements"></textarea>
+
+            <h3>Subsidy</h3>
+            <div class="form-grid two-col">
+              <label><input type="radio" name="subsidy" required /> Yes</label>
+              <label><input type="radio" name="subsidy" /> No</label>
+              <label><input type="radio" name="subsidy" /> Not Sure</label>
+            </div>
+
+            <h3>Preferred Contact Method</h3>
+            <div class="form-grid two-col">
+              <label><input type="checkbox" name="contact-method" /> Phone</label>
+              <label><input type="checkbox" name="contact-method" /> Email</label>
+              <label><input type="checkbox" name="contact-method" /> WhatsApp</label>
+            </div>
+
+            <label><input type="checkbox" name="consent" required /> I agree to receive communication from Exceed Engineering Pvt. Ltd.*</label>
+            <button class="btn btn-primary" type="submit">Get Free Quote</button>
+            <span class="form-response" role="status"></span>
+          </form>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Why Request a Quote?</h3>
+            <ul class="list-check" style="margin-top: 16px;">
+              <li><span>✓</span> Free consultation</li>
+              <li><span>✓</span> No obligation</li>
+              <li><span>✓</span> Response within 24 hours</li>
+              <li><span>✓</span> 500+ satisfied customers</li>
+            </ul>
+          </div>
+          <div class="card" style="margin-top: 20px;">
+            <h3>Need Help?</h3>
+            <p>Call our solar experts for immediate assistance and site survey scheduling.</p>
+            <a class="btn btn-outline" href="tel:+919881079027" style="margin-top: 12px;">Call 9881079027</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Exceed Engineering</h4>
+          <p>Trusted solar EPC partner delivering clean energy solutions across residential, commercial, and industrial sectors.</p>
+          <div style="margin-top: 12px;">
+            <a href="https://www.linkedin.com">LinkedIn</a>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+            <a href="https://twitter.com">Twitter</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="resources.html">Resources</a>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="residential.html">Residential Solar</a>
+          <a href="commercial.html">Commercial Solar</a>
+          <a href="services.html#epc">EPC Services</a>
+          <a href="solar-parks.html">Solar Energy Parks</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>PL 09-99, Shop-C/1, Sawant Plaza &amp; Block, Mide, Pimpri Chinchwad Pune-411019</p>
+          <a href="tel:+919881079027">Rohan Swami: +91 9881079027</a>
+          <a href="tel:+917058401563">Sagar Pasalkar: +91 7058401563</a>
+          <a href="mailto:info@exceedsolar.co.in">www.exceedsolar.co.in</a>
+          <p>Mon-Sat: 9:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Exceed Engineering Pvt. Ltd. All Rights Reserved. | Designed by Exceed Solar Studio</div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/919881079027" aria-label="WhatsApp">💬</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

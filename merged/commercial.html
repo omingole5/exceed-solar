@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commercial & Industrial Solar | Exceed Engineering</title>
+    <meta name="description" content="Commercial and industrial solar EPC solutions by Exceed Engineering. Reduce operating costs and improve energy independence with tailored systems." />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1 class="logo-text">EXCEED <span class="logo-highlight">SOLAR</span></h1>
+                    </a>
+                </div>
+                <nav class="nav-menu" id="navMenu" aria-label="Primary">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li class="dropdown">
+                            <a href="services.html" class="nav-link active">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="residential.html">Residential Solar</a></li>
+                                <li><a href="commercial.html">Commercial & Industrial</a></li>
+                                <li><a href="solar-parks.html">Solar Energy Parks</a></li>
+                                <li><a href="services.html#epc">EPC Services</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="products.html" class="nav-link">Products</a></li>
+                        <li><a href="projects.html" class="nav-link">Projects</a></li>
+                        <li class="dropdown">
+                            <a href="resources.html" class="nav-link">Resources</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="resources.html#calculator">Solar Calculator</a></li>
+                                <li><a href="resources.html#subsidy">Subsidy Info</a></li>
+                                <li><a href="resources.html#faq">FAQs</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-cta">
+                    <div class="header-social social-links">
+                        <a href="https://www.linkedin.com/company/exceed-engineering" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"></a>
+                        <a href="https://www.facebook.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook"></a>
+                        <a href="https://www.instagram.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"></a>
+                        <a href="https://www.youtube.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube"></a>
+                        <a href="https://wa.me/919881079027" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"></a>
+                    </div>
+                    <a href="tel:+919881079027" class="phone-link">
+                        <span class="phone-icon">📞</span> 9881079027
+                    </a>
+                    <a href="quote.html" class="btn btn-primary">Get Quote</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Commercial & Industrial Solar Solutions</h1>
+                <p class="page-subtitle">Reduce operational costs and gain energy independence with tailored EPC solutions</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Industries We Serve</h2>
+                <div class="tag-grid" style="margin-top: 20px;">
+                    <div class="tag">Manufacturing</div>
+                    <div class="tag">Hospitality</div>
+                    <div class="tag">Healthcare</div>
+                    <div class="tag">Education</div>
+                    <div class="tag">Retail</div>
+                    <div class="tag">Logistics</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light">
+            <div class="container two-column">
+                <div>
+                    <h2>Why Businesses Choose Solar</h2>
+                    <p>Commercial solar delivers strong long-term savings, improved energy stability, and ESG benefits. Our team designs systems for maximum ROI and operational resilience.</p>
+                    <ul class="list-check" style="margin-top: 16px;">
+                        <li><span>✓</span> Reduce electricity costs and hedge tariff increases</li>
+                        <li><span>✓</span> Improve sustainability metrics and compliance</li>
+                        <li><span>✓</span> Flexible models: CAPEX, OPEX, or PPA</li>
+                        <li><span>✓</span> Monitoring and O&amp;M support available</li>
+                    </ul>
+                    <div class="notice" style="margin-top: 20px;">Commercial and industrial systems are not eligible for residential subsidy schemes.</div>
+                </div>
+                <div class="card">
+                    <h3>What You Get</h3>
+                    <p>Custom engineering design, structural load analysis, premium components, and transparent pricing.</p>
+                    <a class="btn btn-outline" href="quote.html" style="margin-top: 12px;">Request ROI Study</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container two-column">
+                <div>
+                    <h2>ROI Calculator</h2>
+                    <p>Share your monthly bill to estimate recommended system size and payback period.</p>
+                    <form id="roiCalculatorForm" class="form-grid" data-validate>
+                        <input type="number" id="monthlyBill" placeholder="Monthly Electricity Bill (₹)" required />
+                        <input type="number" id="unitRate" placeholder="Average Unit Rate (₹/kWh)" />
+                        <input type="number" id="systemCost" placeholder="Approx. Cost per kW (₹)" />
+                        <button class="btn btn-primary" type="submit">Get ROI Estimate</button>
+                        <span class="form-response" role="status"></span>
+                    </form>
+                </div>
+                <div class="card" id="roiResults" style="display: none;">
+                    <h3>Estimated Results</h3>
+                    <p><strong>Recommended Size:</strong> <span id="roiSystemSize">-</span> kW</p>
+                    <p><strong>Estimated Investment:</strong> ₹<span id="roiInvestment">-</span></p>
+                    <p><strong>Annual Savings:</strong> ₹<span id="roiAnnualSavings">-</span></p>
+                    <p><strong>Payback Period:</strong> <span id="roiPayback">-</span> years</p>
+                    <p><strong>25-Year Net Benefit:</strong> ₹<span id="roi25Years">-</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light">
+            <div class="container">
+                <h2>Project Outcomes</h2>
+                <div class="card-grid" style="margin-top: 24px;">
+                    <div class="card">
+                        <h3>Manufacturing Unit</h3>
+                        <p>Reduced peak demand and improved energy cost visibility with real-time monitoring.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Healthcare Campus</h3>
+                        <p>Stable daytime power supply with optimized load balancing.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Warehouse Facility</h3>
+                        <p>Lowered monthly electricity spend and improved sustainability reporting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">EXCEED <span class="logo-highlight">SOLAR</span></h3>
+                    <p class="footer-description">Leading solar EPC company providing end-to-end solar solutions for residential, commercial, industrial, and utility-scale projects.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/exceed-engineering" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"></a>
+                        <a href="https://www.facebook.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook"></a>
+                        <a href="https://www.instagram.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"></a>
+                        <a href="https://www.youtube.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube"></a>
+                        <a href="https://wa.me/919881079027" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="residential.html">Residential Solar</a></li>
+                        <li><a href="commercial.html">Commercial & Industrial</a></li>
+                        <li><a href="solar-parks.html">Solar Energy Parks</a></li>
+                        <li><a href="services.html#epc">EPC Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><strong>Phone:</strong> <a href="tel:+919881079027">+91 9881079027</a> / <a href="tel:+917058401563">+91 7058401563</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:info@exceedsolar.co.in">info@exceedsolar.co.in</a></li>
+                        <li><strong>Address:</strong> Sawant Plaza &amp; Block, Mide, Pimpri Chinchwad, Pune 411019</li>
+                        <li><strong>Hours:</strong> Mon-Sat 9:00 AM - 7:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Exceed Engineering Pvt. Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919881079027" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <span class="whatsapp-icon">💬</span>
+    </a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
