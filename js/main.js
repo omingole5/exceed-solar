@@ -738,6 +738,141 @@ function initActiveNavOnScroll() {
 }
 
 // ==========================================
+// TESTIMONIALS CAROUSEL
+// ==========================================
+
+function initTestimonialsCarousel() {
+    const track = document.getElementById('testimonialsTrack');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const dotsContainer = document.getElementById('carouselDots');
+
+    if (!track || !prevBtn || !nextBtn) return;
+
+    const cards = track.querySelectorAll('.testimonial-card');
+    if (cards.length === 0) return;
+
+    let currentIndex = 0;
+    let cardsToShow = 3;
+    let autoPlayInterval;
+
+    // Determine cards to show based on viewport
+    function updateCardsToShow() {
+        if (window.innerWidth < 768) {
+            cardsToShow = 1;
+        } else if (window.innerWidth < 1024) {
+            cardsToShow = 2;
+        } else {
+            cardsToShow = 3;
+        }
+    }
+
+    // Calculate total slides
+    function getTotalSlides() {
+        return Math.ceil(cards.length / cardsToShow);
+    }
+
+    // Create dots
+    function createDots() {
+        if (!dotsContainer) return;
+        dotsContainer.innerHTML = '';
+        const totalSlides = getTotalSlides();
+        for (let i = 0; i < totalSlides; i++) {
+            const dot = document.createElement('button');
+            dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', `Go to slide ${i + 1}`);
+            dot.addEventListener('click', () => goToSlide(i));
+            dotsContainer.appendChild(dot);
+        }
+    }
+
+    // Update dots
+    function updateDots() {
+        if (!dotsContainer) return;
+        const dots = dotsContainer.querySelectorAll('.carousel-dot');
+        const slideIndex = Math.floor(currentIndex / cardsToShow);
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === slideIndex);
+        });
+    }
+
+    // Go to specific slide
+    function goToSlide(slideIndex) {
+        currentIndex = slideIndex * cardsToShow;
+        if (currentIndex >= cards.length) {
+            currentIndex = 0;
+        }
+        updateCarousel();
+    }
+
+    // Update carousel position
+    function updateCarousel() {
+        const cardWidth = cards[0].offsetWidth;
+        const gap = 24; // spacing-md
+        const offset = currentIndex * (cardWidth + gap);
+        track.style.transform = `translateX(-${offset}px)`;
+        updateDots();
+    }
+
+    // Next slide
+    function nextSlide() {
+        currentIndex += cardsToShow;
+        if (currentIndex >= cards.length) {
+            currentIndex = 0;
+        }
+        updateCarousel();
+    }
+
+    // Previous slide
+    function prevSlide() {
+        currentIndex -= cardsToShow;
+        if (currentIndex < 0) {
+            currentIndex = Math.max(0, cards.length - cardsToShow);
+        }
+        updateCarousel();
+    }
+
+    // Auto play
+    function startAutoPlay() {
+        autoPlayInterval = setInterval(nextSlide, 5000);
+    }
+
+    function stopAutoPlay() {
+        clearInterval(autoPlayInterval);
+    }
+
+    // Event listeners
+    nextBtn.addEventListener('click', () => {
+        stopAutoPlay();
+        nextSlide();
+        startAutoPlay();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        stopAutoPlay();
+        prevSlide();
+        startAutoPlay();
+    });
+
+    // Pause on hover
+    track.addEventListener('mouseenter', stopAutoPlay);
+    track.addEventListener('mouseleave', startAutoPlay);
+
+    // Handle resize
+    window.addEventListener('resize', debounce(() => {
+        updateCardsToShow();
+        createDots();
+        updateCarousel();
+    }, 250));
+
+    // Initialize
+    updateCardsToShow();
+    createDots();
+    updateCarousel();
+    startAutoPlay();
+}
+
+// ==========================================
 // INITIALIZE ALL FUNCTIONALITY
 // ==========================================
 
@@ -756,6 +891,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initROICalculator();
     initScrollAnimations();
     initActiveNavOnScroll();
+    initTestimonialsCarousel();
 
     console.log('Exceed Solar website initialized successfully!');
 });

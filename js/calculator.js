@@ -283,19 +283,19 @@ function runSolarCalculation() {
 
     // Validate inputs
     if (!Number.isFinite(monthlyBill) || monthlyBill <= 0) {
-        showCalculatorError('Please enter a valid monthly electricity bill amount (greater than 0)');
+        showCalculatorError('Help us estimate your savings! Please enter your average monthly electricity bill.');
         monthlyBillEl?.focus();
         return;
     }
 
     if (!Number.isFinite(roofArea) || roofArea <= 0) {
-        showCalculatorError('Please enter a valid roof area (greater than 0)');
+        showCalculatorError('We need to know your available roof space to recommend the right system size.');
         roofAreaEl?.focus();
         return;
     }
 
     if (!systemType) {
-        showCalculatorError('Please select a system type');
+        showCalculatorError('Please select a system type (Residential or Commercial) to proceed.');
         systemTypeEl?.focus();
         return;
     }
@@ -309,7 +309,7 @@ function runSolarCalculation() {
         // Adjust system size to fit available roof
         const adjustedSize = Math.floor(roofArea / CALCULATOR_CONSTANTS.SPACE_PER_KW * 2) / 2;
         if (adjustedSize < 1) {
-            showCalculatorError('Roof area is too small for a solar installation. Minimum 100 sq.ft. required for 1 kW.');
+            showCalculatorError('It looks like the available roof area might be a bit small. We typically need at least 100 sq.ft. for a 1 kW system.');
             return;
         }
         systemSize = adjustedSize;
