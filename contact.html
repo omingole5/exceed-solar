@@ -18,8 +18,12 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <a href="index.html">
-                        <h1 class="logo-text">EXCEED <span class="logo-highlight">SOLAR</span></h1>
+                    <a href="index.html" class="logo-link" aria-label="Exceed Solar home">
+                        <img src="media/logo.jpeg" alt="Exceed Solar logo" class="logo-mark">
+                        <span class="logo-copy">
+                            <span class="logo-text">Exceed Solar</span>
+                            <span class="logo-subtext">Engineering Pvt. Ltd.</span>
+                        </span>
                     </a>
                 </div>
 
@@ -83,7 +87,11 @@
                         <h2>Send Us a Message</h2>
                         <p>Fill out the form and our team will get back to you within 24 hours.</p>
 
-                        <form id="contactForm" data-validate>
+                        <form id="contactForm" data-form-type="contact" data-success-message="Thank you! Your message has been sent. Our team will contact you within 24 hours.">
+                            <div class="form-honeypot" aria-hidden="true">
+                                <label for="website">Website</label>
+                                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                            </div>
                             <div class="form-grid two-col">
                                 <div class="form-group">
                                     <label for="name">Full Name *</label>
@@ -209,11 +217,15 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-column">
-                    <h3 class="footer-title">EXCEED <span class="logo-highlight">SOLAR</span></h3>
+                    <div class="footer-brand">
+                        <img src="media/logo.jpeg" alt="Exceed Solar logo" class="footer-brand-logo">
+                        <div class="footer-brand-text">
+                            <h3 class="footer-title">Exceed Solar</h3>
+                            <p class="footer-tagline">Engineering Pvt. Ltd.</p>
+                        </div>
+                    </div>
                     <p class="footer-description">Leading solar EPC company providing end-to-end solar solutions for residential, commercial, and industrial applications across India.</p>
                     <div class="social-links">
-                        <a href="https://www.linkedin.com/company/exceed-engineering" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"></a>
-                        <a href="https://www.facebook.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook"></a>
                         <a href="https://www.instagram.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"></a>
                         <a href="https://wa.me/919881079027" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"></a>
                     </div>

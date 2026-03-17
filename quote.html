@@ -23,8 +23,12 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <a href="index.html">
-                        <h1 class="logo-text">EXCEED <span class="logo-highlight">SOLAR</span></h1>
+                    <a href="index.html" class="logo-link" aria-label="Exceed Solar home">
+                        <img src="media/logo.jpeg" alt="Exceed Solar logo" class="logo-mark">
+                        <span class="logo-copy">
+                            <span class="logo-text">Exceed Solar</span>
+                            <span class="logo-subtext">Engineering Pvt. Ltd.</span>
+                        </span>
                     </a>
                 </div>
 
@@ -130,7 +134,11 @@
                 </div>
 
                 <div class="quote-form-wrapper">
-                    <form class="quote-form" id="quoteForm">
+                    <form class="quote-form" id="quoteForm" data-form-type="quote" data-success-message="Thank you! Your quote request has been sent successfully. Our team will contact you within 24 hours with a detailed quotation.">
+                        <div class="form-honeypot" aria-hidden="true">
+                            <label for="website">Website</label>
+                            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
                         <h3>Personal Information</h3>
 
                         <div class="form-row">
@@ -456,13 +464,18 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-column">
-                    <h3 class="footer-title">EXCEED <span class="logo-highlight">SOLAR</span></h3>
+                    <div class="footer-brand">
+                        <img src="media/logo.jpeg" alt="Exceed Solar logo" class="footer-brand-logo">
+                        <div class="footer-brand-text">
+                            <h3 class="footer-title">Exceed Solar</h3>
+                            <p class="footer-tagline">Engineering Pvt. Ltd.</p>
+                        </div>
+                    </div>
                     <p class="footer-description">Leading solar EPC company providing end-to-end solar solutions for
                         residential, commercial, and industrial applications across India.</p>
                     <div class="social-links">
-                        <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
-                        <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
-                        <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                        <a href="https://www.instagram.com/exceedsolar" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"></a>
+                        <a href="https://wa.me/919881079027" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"></a>
                     </div>
                 </div>
 
@@ -529,75 +542,6 @@
     <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
     <script src="js/main.js"></script>
-    <script>
-        // Quote Form Handling
-        document.getElementById('quoteForm').addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            const formMessage = document.getElementById('formMessage');
-            const formData = new FormData(this);
-
-            // Validation
-            const consent = document.getElementById('consent').checked;
-            if (!consent) {
-                alert('Please agree to receive quotation and communication');
-                return;
-            }
-
-            // Show loading message
-            formMessage.textContent = 'Submitting your quote request...';
-            formMessage.style.color = '#007bff';
-
-            // Simulate form submission (replace with actual backend integration)
-            setTimeout(() => {
-                formMessage.textContent = 'Thank you! Your quote request has been submitted successfully. Our team will contact you within 24 hours with a detailed quotation.';
-                formMessage.style.color = '#28a745';
-
-                // Scroll to message
-                formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-
-                // Reset form
-                this.reset();
-
-                // Clear message after 10 seconds
-                setTimeout(() => {
-                    formMessage.textContent = '';
-                }, 10000);
-            }, 1500);
-
-            // In production, send data to backend:
-            // fetch('/api/quote', {
-            //     method: 'POST',
-            //     body: formData
-            // })
-            // .then(response => response.json())
-            // .then(data => {
-            //     // Handle success
-            // })
-            // .catch(error => {
-            //     // Handle error
-            // });
-        });
-
-        // Form field interactions
-        document.getElementById('propertyType').addEventListener('change', function () {
-            const value = this.value;
-            const roofTypeField = document.getElementById('roofType');
-
-            if (value === 'farmland') {
-                roofTypeField.value = 'ground';
-            }
-        });
-
-        document.getElementById('monthlyBill').addEventListener('input', function () {
-            const bill = parseFloat(this.value);
-            const tariffField = document.getElementById('tariffRate');
-
-            if (!tariffField.value && bill) {
-                tariffField.value = '8'; // Default tariff suggestion
-            }
-        });
-    </script>
 </body>
 
 </html>

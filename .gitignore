@@ -1,1 +1,15 @@
-*:Zone.Identifier
+node_modules/
+.env
+
+# AI / agent instruction files
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+COPILOT.md
+CODEX.md
+.cursorrules
+.cursorignore
+.github/copilot-instructions.md
+
+# Local Netlify folder
+.netlify

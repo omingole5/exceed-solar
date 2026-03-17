@@ -1,0 +1,10 @@
+{
+  "name": "exceed-solar-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static marketing site for Exceed Solar with a serverless form submission endpoint.",
+  "dependencies": {
+    "nodemailer": "^8.0.2",
+    "pdfkit": "^0.15.2"
+  }
+}

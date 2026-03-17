@@ -108,8 +108,17 @@
         padding: var(--spacing-sm) 0;
     }
 
+    .logo-mark {
+        width: 64px;
+        max-height: 48px;
+    }
+
     .logo-text {
-        font-size: 20px;
+        font-size: 0.95rem;
+    }
+
+    .logo-subtext {
+        font-size: 0.62rem;
     }
 
     /* Hide desktop navigation */
@@ -216,8 +225,23 @@
         padding: 60px 0;
     }
 
+    .hero .container {
+        grid-template-columns: 1fr;
+    }
+
     .hero-content {
         text-align: center;
+    }
+
+    .hero-visual {
+        justify-self: center;
+        width: min(100%, 360px);
+    }
+
+    .hero-highlight {
+        position: static;
+        max-width: none;
+        margin-top: -24px;
     }
 
     .hero-title {
@@ -439,6 +463,10 @@
         justify-content: center;
     }
 
+    .footer-brand {
+        justify-content: center;
+    }
+
     .footer-links,
     .footer-contact {
         text-align: center;
@@ -472,10 +500,8 @@
         padding: var(--spacing-sm);
     }
 
-    .photo-placeholder {
-        width: 100px;
-        height: 100px;
-        font-size: 1.5rem;
+    .about-photo-frame img {
+        min-height: 280px;
     }
 
     /* Products */

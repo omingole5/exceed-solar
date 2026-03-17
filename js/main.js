@@ -289,58 +289,23 @@ function validatePhone(phone) {
 }
 
 function initFormValidation() {
-    const forms = document.querySelectorAll('form');
+    const forms = document.querySelectorAll('form[data-form-type]');
 
     forms.forEach(form => {
-        form.addEventListener('submit', function(e) {
+        form.addEventListener('submit', async function(e) {
             e.preventDefault();
-
-            // Check for data-validate attribute (Codex style)
-            const isValidateForm = form.hasAttribute('data-validate');
 
             // Basic validation
             let isValid = true;
-            const formData = new FormData(form);
-            const errors = [];
-
-            // Validate required fields
-            const requiredFields = form.querySelectorAll('[required]');
-            requiredFields.forEach(field => {
-                if (!field.value.trim()) {
+            const fields = form.querySelectorAll('input, select, textarea');
+            fields.forEach(field => {
+                if (!validateField(field)) {
                     isValid = false;
-                    field.classList.add('error');
-                    field.style.borderColor = '#f44336';
-                    errors.push(`${field.name || field.id} is required`);
-                } else {
-                    field.classList.remove('error');
-                    field.style.borderColor = '';
-                }
-            });
-
-            // Validate email
-            const emailFields = form.querySelectorAll('input[type="email"]');
-            emailFields.forEach(field => {
-                if (field.value && !validateEmail(field.value)) {
-                    isValid = false;
-                    field.classList.add('error');
-                    field.style.borderColor = '#f44336';
-                    errors.push('Please enter a valid email address');
-                }
-            });
-
-            // Validate phone
-            const phoneFields = form.querySelectorAll('input[type="tel"]');
-            phoneFields.forEach(field => {
-                if (field.value && !validatePhone(field.value)) {
-                    isValid = false;
-                    field.classList.add('error');
-                    field.style.borderColor = '#f44336';
-                    errors.push('Please enter a valid 10-digit phone number');
                 }
             });
 
             if (isValid) {
-                handleFormSubmission(form, formData);
+                await handleFormSubmission(form);
             } else {
                 showFormMessage(form, 'Please fill in all required fields correctly.', 'error');
             }
@@ -366,15 +331,21 @@ function initFormValidation() {
 function validateField(field) {
     let isValid = true;
 
-    if (field.hasAttribute('required') && !field.value.trim()) {
+    if (field.type === 'checkbox') {
+        isValid = !field.required || field.checked;
+    } else if (field.hasAttribute('required') && !field.value.trim()) {
         isValid = false;
     }
 
-    if (field.type === 'email' && field.value && !validateEmail(field.value)) {
+    if (isValid && field.type === 'email' && field.value && !validateEmail(field.value)) {
         isValid = false;
     }
 
-    if (field.type === 'tel' && field.value && !validatePhone(field.value)) {
+    if (isValid && field.type === 'tel' && field.value && !validatePhone(field.value)) {
+        isValid = false;
+    }
+
+    if (isValid && typeof field.checkValidity === 'function' && !field.checkValidity()) {
         isValid = false;
     }
 
@@ -389,41 +360,78 @@ function validateField(field) {
     return isValid;
 }
 
-function handleFormSubmission(form, formData) {
+function buildFormPayload(form) {
+    const payload = {
+        formType: form.dataset.formType || 'contact',
+        sourcePage: window.location.pathname,
+        submittedAt: new Date().toISOString()
+    };
+    const formData = new FormData(form);
+
+    formData.forEach((value, key) => {
+        payload[key] = typeof value === 'string' ? value.trim() : value;
+    });
+
+    form.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+        if (checkbox.name && checkbox.name !== 'website' && !(checkbox.name in payload)) {
+            payload[checkbox.name] = 'No';
+        }
+
+        if (checkbox.name && checkbox.checked) {
+            payload[checkbox.name] = 'Yes';
+        }
+    });
+
+    return payload;
+}
+
+async function handleFormSubmission(form) {
     // Show loading state
     const submitBtn = form.querySelector('button[type="submit"]');
     const originalText = submitBtn.textContent;
     submitBtn.textContent = 'Sending...';
     submitBtn.disabled = true;
+    showFormMessage(form, 'Submitting your details...', 'info');
 
-    // Simulate form submission (replace with actual API call in production)
-    setTimeout(() => {
-        // Success
-        showFormMessage(form, 'Thank you! Our team will contact you within 24 hours.', 'success');
-        form.reset();
+    try {
+        const payload = JSON.stringify(buildFormPayload(form));
+        const endpoints = ['/.netlify/functions/submit-form', '/api/submit-form'];
+        let lastError = new Error('Unable to send your request right now.');
+
+        for (const endpoint of endpoints) {
+            try {
+                const response = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: payload
+                });
+                const result = await response.json().catch(() => ({}));
+
+                if (!response.ok) {
+                    throw new Error(result.error || 'Unable to send your request right now.');
+                }
+
+                const successMessage = form.dataset.successMessage || 'Thank you! Our team will contact you within 24 hours.';
+                showFormMessage(form, successMessage, 'success');
+                form.reset();
+                lastError = null;
+                break;
+            } catch (error) {
+                lastError = error;
+            }
+        }
+
+        if (lastError) {
+            throw lastError;
+        }
+    } catch (error) {
+        showFormMessage(form, error.message || 'Something went wrong. Please try again.', 'error');
+    } finally {
         submitBtn.textContent = originalText;
         submitBtn.disabled = false;
-
-        // In production, replace with actual fetch/axios call:
-        /*
-        fetch('/api/submit-form', {
-            method: 'POST',
-            body: formData
-        })
-        .then(response => response.json())
-        .then(data => {
-            showFormMessage(form, 'Thank you! We will contact you within 24 hours.', 'success');
-            form.reset();
-        })
-        .catch(error => {
-            showFormMessage(form, 'Something went wrong. Please try again.', 'error');
-        })
-        .finally(() => {
-            submitBtn.textContent = originalText;
-            submitBtn.disabled = false;
-        });
-        */
-    }, 1500);
+    }
 }
 
 function showFormMessage(form, message, type) {
@@ -445,10 +453,11 @@ function showFormMessage(form, message, type) {
     messageElement.className = `form-message ${type}`;
     messageElement.style.display = 'block';
 
-    // Auto-hide after 5 seconds
-    setTimeout(() => {
-        messageElement.style.display = 'none';
-    }, 5000);
+    if (type === 'error' || type === 'info') {
+        setTimeout(() => {
+            messageElement.style.display = 'none';
+        }, 5000);
+    }
 }
 
 // ==========================================
@@ -675,6 +684,31 @@ function initROICalculator() {
     }
 }
 
+function initQuoteFormHelpers() {
+    const quoteForm = document.getElementById('quoteForm');
+
+    if (!quoteForm) return;
+
+    const propertyTypeField = document.getElementById('propertyType');
+    const roofTypeField = document.getElementById('roofType');
+    const monthlyBillField = document.getElementById('monthlyBill');
+    const tariffField = document.getElementById('tariffRate');
+
+    propertyTypeField?.addEventListener('change', function() {
+        if (this.value === 'farmland' && roofTypeField) {
+            roofTypeField.value = 'ground';
+        }
+    });
+
+    monthlyBillField?.addEventListener('input', function() {
+        const bill = parseFloat(this.value);
+
+        if (!tariffField?.value && bill > 0) {
+            tariffField.value = '8';
+        }
+    });
+}
+
 // ==========================================
 // SCROLL ANIMATIONS
 // ==========================================
@@ -889,6 +923,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initFaqFilter();
     initProjectFilter();
     initROICalculator();
+    initQuoteFormHelpers();
     initScrollAnimations();
     initActiveNavOnScroll();
     initTestimonialsCarousel();
