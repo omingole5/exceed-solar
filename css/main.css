@@ -162,6 +162,32 @@ p {
     margin: 0 auto;
 }
 
+.card,
+.service-card,
+.feature-card,
+.testimonial-card,
+.project-card,
+.product-card,
+.form-card,
+.quote-form-wrapper,
+.calculator-form,
+.calculator-results,
+.result-group,
+.contact-item,
+.footer-column,
+.hero-content,
+.hero-visual,
+.about-content,
+.about-image,
+.quote-intro,
+.quote-form,
+.subsidy-breakdown,
+.subsidy-eligibility,
+.subsidy-process,
+.subsidy-documents {
+    min-width: 0;
+}
+
 section,
 .section {
     padding: var(--spacing-xxl) 0;
@@ -1210,6 +1236,7 @@ input,
 select,
 textarea {
     width: 100%;
+    max-width: 100%;
     padding: 12px 14px;
     border-radius: var(--radius-sm);
     border: 1px solid var(--color-gray);
@@ -1235,6 +1262,15 @@ textarea.error {
 textarea {
     min-height: 120px;
     resize: vertical;
+}
+
+select,
+textarea,
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"] {
+    appearance: none;
 }
 
 .form-row {
