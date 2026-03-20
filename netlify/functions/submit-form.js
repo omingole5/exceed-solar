@@ -78,9 +78,13 @@ exports.handler = async (event) => {
             body: JSON.stringify({ ok: true })
         };
     } catch (error) {
+        console.error('Email send error:', error);
         return {
             statusCode: 500,
-            body: JSON.stringify({ error: 'Failed to send email.' })
+            body: JSON.stringify({ 
+                error: 'Failed to send email.',
+                details: process.env.NODE_ENV === 'development' ? error.message : undefined
+            })
         };
     }
 };
