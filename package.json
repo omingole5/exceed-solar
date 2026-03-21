@@ -3,8 +3,20 @@
   "private": true,
   "version": "1.0.0",
   "description": "Static marketing site for Exceed Solar with a serverless form submission endpoint.",
+  "scripts": {
+    "optimize:images": "node scripts/optimize-images.js --all",
+    "optimize:images:responsive": "node scripts/optimize-images.js --all --responsive",
+    "optimize:image": "node scripts/optimize-images.js",
+    "build": "node scripts/build.js",
+    "build:images": "npm run optimize:images:responsive"
+  },
   "dependencies": {
     "nodemailer": "^8.0.2",
     "pdfkit": "^0.15.2"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "sharp": "^0.34.5",
+    "terser": "^5.46.1"
   }
 }
