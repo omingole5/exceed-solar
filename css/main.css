@@ -7,9 +7,9 @@
    ========================================== */
 :root {
     /* Colors - Primary */
-    --color-primary-dark: #013f10;
-    --color-primary: #015916;
-    --color-primary-light: #1f7a31;
+    --color-primary-dark: #084a5d;
+    --color-primary: #0b627c;
+    --color-primary-light: #1284a6;
 
     /* Colors - Secondary */
     --color-secondary: #d08b24;
@@ -60,7 +60,7 @@
     --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
     --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
-    --shadow-xl: 0 16px 40px rgba(1, 63, 16, 0.16);
+    --shadow-xl: 0 16px 40px rgba(8, 74, 93, 0.16);
 
     /* Transitions */
     --transition-fast: 0.2s ease;
@@ -258,7 +258,7 @@ section,
 .nav-link:hover,
 .nav-link.active {
     color: var(--color-primary);
-    background-color: rgba(1, 89, 22, 0.08);
+    background-color: rgba(11, 98, 124, 0.08);
 }
 
 /* Dropdown Menu */
@@ -301,7 +301,7 @@ section,
 }
 
 .dropdown-menu a:hover {
-    background-color: rgba(1, 89, 22, 0.08);
+    background-color: rgba(11, 98, 124, 0.08);
     color: var(--color-primary);
 }
 
@@ -325,7 +325,7 @@ section,
 
 .phone-link:hover {
     color: var(--color-primary);
-    background-color: rgba(1, 89, 22, 0.08);
+    background-color: rgba(11, 98, 124, 0.08);
 }
 
 .phone-icon {
@@ -417,11 +417,11 @@ section,
 .btn-ghost {
     background-color: transparent;
     color: var(--color-primary-dark);
-    border: 1px solid rgba(1, 63, 16, 0.2);
+    border: 1px solid rgba(8, 74, 93, 0.2);
 }
 
 .btn-ghost:hover {
-    background-color: rgba(1, 63, 16, 0.05);
+    background-color: rgba(8, 74, 93, 0.05);
 }
 
 .btn-large {
@@ -441,7 +441,7 @@ section,
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: rgba(1, 89, 22, 0.08);
+    background: rgba(11, 98, 124, 0.08);
     color: var(--color-primary);
     padding: 6px 14px;
     border-radius: var(--radius-full);
@@ -483,7 +483,7 @@ section,
     color: var(--color-white);
     overflow: hidden;
     background:
-        linear-gradient(125deg, rgba(1, 63, 16, 0.9) 0%, rgba(1, 89, 22, 0.76) 60%, rgba(208, 139, 36, 0.32) 100%),
+        linear-gradient(125deg, rgba(8, 74, 93, 0.9) 0%, rgba(11, 98, 124, 0.76) 60%, rgba(208, 139, 36, 0.32) 100%),
         url('../media/solar-energy-revolution-embracing-sustainability-through-solar-panels-for-clean-renewable-power-generative-ai-photo.jpg') center/cover no-repeat;
     padding: 100px 0;
 }
@@ -605,7 +605,7 @@ section,
 /* Page Hero */
 .page-hero,
 .page-header {
-    background: linear-gradient(135deg, rgba(1, 63, 16, 0.96) 0%, rgba(1, 89, 22, 0.88) 65%, rgba(208, 139, 36, 0.68) 100%);
+    background: linear-gradient(135deg, rgba(8, 74, 93, 0.96) 0%, rgba(11, 98, 124, 0.88) 65%, rgba(208, 139, 36, 0.68) 100%);
     color: var(--color-white);
     padding: 80px 0;
     text-align: center;
@@ -1304,7 +1304,7 @@ input[type="number"] {
 }
 
 .form-message.info {
-    background: rgba(1, 89, 22, 0.08);
+    background: rgba(11, 98, 124, 0.08);
     color: var(--color-primary);
 }
 
@@ -1619,7 +1619,7 @@ input[type="number"] {
 
 .about-photo-frame {
     padding: 14px;
-    background: linear-gradient(135deg, rgba(1, 63, 16, 0.12), rgba(208, 139, 36, 0.24));
+    background: linear-gradient(135deg, rgba(8, 74, 93, 0.12), rgba(208, 139, 36, 0.24));
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-lg);
 }
