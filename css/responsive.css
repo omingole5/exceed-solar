@@ -14,20 +14,12 @@
     }
 
     .logo-link {
-        gap: 10px;
+        justify-content: center;
     }
 
     .logo-mark {
-        width: 72px;
-        max-height: 52px;
-    }
-
-    .logo-text {
-        font-size: 1rem;
-    }
-
-    .logo-subtext {
-        font-size: 0.66rem;
+        width: 108px;
+        max-height: 76px;
     }
 
     .header-cta {
@@ -273,16 +265,8 @@
     }
 
     .logo-mark {
-        width: 64px;
-        max-height: 48px;
-    }
-
-    .logo-text {
-        font-size: 0.95rem;
-    }
-
-    .logo-subtext {
-        font-size: 0.62rem;
+        width: 92px;
+        max-height: 66px;
     }
 
     .header-content {
@@ -727,23 +711,9 @@
         width: 96%;
     }
 
-    .logo-copy {
-        gap: 0;
-    }
-
-    .logo-text {
-        font-size: 0.84rem;
-        letter-spacing: 0.05em;
-    }
-
-    .logo-subtext {
-        font-size: 0.56rem;
-        letter-spacing: 0.08em;
-    }
-
     .logo-mark {
-        width: 56px;
-        max-height: 42px;
+        width: 78px;
+        max-height: 56px;
     }
 
     h1 { font-size: 1.75rem; }
